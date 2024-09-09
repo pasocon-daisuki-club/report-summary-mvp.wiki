@@ -70,3 +70,7 @@ GitHub CodeQL を使用する。
 <img width="487" alt="image" src="https://github.com/user-attachments/assets/9f861a1c-5719-493e-90c5-3d2c6bc54050">
 
 Docs: https://codeql.github.com/docs/
+
+### 4. IaC Scanning
+
+[接続されている GitHub リポジトリまたは Azure DevOps プロジェクトをスキャンする](https://learn.microsoft.com/ja-jp/azure/defender-for-cloud/iac-vulnerabilities)
