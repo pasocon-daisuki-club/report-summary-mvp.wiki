@@ -88,3 +88,7 @@ Microsoft Security DevOps に含まれている IaC スキャン ツールは以
 trivy を使用する。
 
 https://github.com/aquasecurity/trivy-action
+
+### 6. DAST (Dynamic Application Security Test)
+
+### 7. Infra Scanning / Compliance Check
