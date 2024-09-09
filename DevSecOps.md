@@ -13,7 +13,7 @@ GitHubリポジトリ内の機密情報、IAM のアクセスキーや JWT 生�
 使用するもの: GitHub Dependbot,Snykなど
 
 ### 3. SAST (Static Application Security Test)
-ソースコードの静的解析です。問題のある関数の使い方等を調査する。
+ソースコードの静的解析。問題のある関数の使い方等を調査する。
 
 使用するもの: GitHub CodeQL, Snykなど
 
@@ -60,4 +60,10 @@ GitHub Dependabot を使用する。
 問題があるライブラリがある場合、Securityタブから確認可能。メールでも通知してくれる。
 
 ![image](https://github.com/user-attachments/assets/0a18e083-36fa-4c91-a57f-ca923575ca7c)
+
+### 3. SAST (Static Application Security Test)
+
+GitHub CodeQL を使用する。
+
+<img width="1026" alt="image" src="https://github.com/user-attachments/assets/2ba7032c-9d38-4740-bb2c-fa8641296f9a">
 
