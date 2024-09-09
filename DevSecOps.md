@@ -73,4 +73,12 @@ Docs: https://codeql.github.com/docs/
 
 ### 4. IaC Scanning
 
+Microsoft Security DevOps を使用する。
+
+Microsoft Security DevOps に含まれている IaC スキャン ツールは以下の通り。
+
+- **Template Analyzer**: Azure Resource Manager テンプレート (ARM テンプレート) と Bicep テンプレートに対してルールを実行。
+- **Terrascan**: CloudFormation、Docker、Helm、Kubernetes、Kustomize、Terraform の各テンプレートでルールを実行。
+- **Checkov**: ARM テンプレートと、CloudFormation、Docker、Helm、Kubernetes、Kustomize、Terraform の各テンプレートでルールを実行。
+
 [接続されている GitHub リポジトリまたは Azure DevOps プロジェクトをスキャンする](https://learn.microsoft.com/ja-jp/azure/defender-for-cloud/iac-vulnerabilities)
