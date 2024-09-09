@@ -10,12 +10,12 @@ GitHubリポジトリ内の機密情報、IAM のアクセスキーや JWT 生�
 ### 2. SCA (Software Composition Analysis)
 サードパーティやオープンソースなライブラリの既知の脆弱性等を確認する。
 
-使用するもの: GitHub Dependbot、Snykなど
+使用するもの: GitHub Dependbot,Snykなど
 
 ### 3. SAST (Static Application Security Test)
 ソースコードの静的解析です。問題のある関数の使い方等を調査する。
 
-使用するもの: Snykなど
+使用するもの: GitHub CodeQL, Snykなど
 
 ### 4. IaC Scanning
 コード（構成ファイル）をスキャンしてセキュリティやコンプライアンスの問題を検出する。
