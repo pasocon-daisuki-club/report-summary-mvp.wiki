@@ -51,3 +51,8 @@ GitHub Secret Scanning を使用する。
 
 ![image](https://github.com/user-attachments/assets/4c2148df-d848-4a66-a5b8-ebe90cac9d4f)
 
+### 2. SCA (Software Composition Analysis)
+
+GitHub Dependabot を使用する。
+
+![image](https://github.com/user-attachments/assets/1d825704-687c-439d-bb1f-49369932d3cc)
