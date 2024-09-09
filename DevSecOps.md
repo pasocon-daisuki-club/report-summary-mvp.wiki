@@ -1,0 +1,32 @@
+# DevSecOps
+
+### 1. Secret Scanning
+GitHubリポジトリ内の機密情報、IAMのアクセスキーやJWT生成のSecret等をソースコードにベタ書きしていないか調査する。
+
+### 2. SCA (Software Composition Analysis)
+サードパーティやオープンソースなライブラリの既知の脆弱性等を確認する。
+使用するもの: GitHub Dependbot、Snykなど
+
+### 3. SAST (Static Application Security Test)
+ソースコードの静的解析です。問題のある関数の使い方等を調査する。
+使用するもの: Snykなど
+
+### 4. IaC Scanning
+コード（構成ファイル）をスキャンしてセキュリティやコンプライアンスの問題を検出する。
+使用するもの: checkovなど
+
+### 5. Container Scanning
+コンテナイメージ内のソフトウェアパッケージやライブラリの脆弱性を調査する。
+使用するもの: Trivy, Snykなど
+
+### 6. DAST (Dynamic Application Security Test)
+アプリケーションの静的解析。脆弱性診断用のツールが使用されることもあるが、開発プロセスに含めるためには自動化をしておく。
+ツール: ZAP, Vexなど
+
+### 7. Infra Scanning / Compliance Check
+インフラストラクチャの設定や構成をスキャンして、セキュリティやコンプライアンスの問題を検出する。
+ツール: Azure Policy as Code workflowsなど
+
+![image](https://github.com/user-attachments/assets/31ff0adb-5263-4cdb-bda7-f82a6fbfb307)
+
+https://owasp.org/www-project-devsecops-guideline/
