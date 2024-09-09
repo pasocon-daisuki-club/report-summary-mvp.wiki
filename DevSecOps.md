@@ -67,3 +67,4 @@ GitHub CodeQL を使用する。
 
 <img width="1026" alt="image" src="https://github.com/user-attachments/assets/2ba7032c-9d38-4740-bb2c-fa8641296f9a">
 
+<img width="487" alt="image" src="https://github.com/user-attachments/assets/9f861a1c-5719-493e-90c5-3d2c6bc54050">
