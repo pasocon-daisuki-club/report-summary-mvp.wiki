@@ -56,3 +56,8 @@ GitHub Secret Scanning を使用する。
 GitHub Dependabot を使用する。
 
 ![image](https://github.com/user-attachments/assets/1d825704-687c-439d-bb1f-49369932d3cc)
+
+問題があるライブラリがある場合、Securityタブから確認可能。メールでも通知してくれる。
+
+![image](https://github.com/user-attachments/assets/0a18e083-36fa-4c91-a57f-ca923575ca7c)
+
