@@ -5,7 +5,7 @@
 開発（Development）、セキュリティ（Security）、運用（Operations）の各チームが協力して、セキュリティをソフトウェア開発プロセスの初期段階から組み込むアプローチ。これにより、セキュリティの問題を早期に発見し、修正することができる。
 
 ### 1. Secret Scanning
-GitHubリポジトリ内の機密情報、IAMのアクセスキーやJWT生成のSecret等をソースコードにベタ書きしていないか調査する。
+GitHubリポジトリ内の機密情報、IAM のアクセスキーや JWT 生成の Secret 等をソースコードにベタ書きしていないか調査する。
 
 ### 2. SCA (Software Composition Analysis)
 サードパーティやオープンソースなライブラリの既知の脆弱性等を確認する。
@@ -34,3 +34,14 @@ GitHubリポジトリ内の機密情報、IAMのアクセスキーやJWT生成�
 ![image](https://github.com/user-attachments/assets/31ff0adb-5263-4cdb-bda7-f82a6fbfb307)
 
 https://owasp.org/www-project-devsecops-guideline/
+
+## 実装
+
+### 1. Secret Scanning
+
+GitHub Secret Scanning を使用する。
+
+![image](https://github.com/user-attachments/assets/1222d054-3f59-4035-bf7a-aa6d288b43e7)
+
+![image](https://github.com/user-attachments/assets/4c2148df-d848-4a66-a5b8-ebe90cac9d4f)
+
