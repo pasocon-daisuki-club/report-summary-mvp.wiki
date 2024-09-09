@@ -82,3 +82,9 @@ Microsoft Security DevOps に含まれている IaC スキャン ツールは以
 - **Checkov**: ARM テンプレートと、CloudFormation、Docker、Helm、Kubernetes、Kustomize、Terraform の各テンプレートでルールを実行。
 
 [接続されている GitHub リポジトリまたは Azure DevOps プロジェクトをスキャンする](https://learn.microsoft.com/ja-jp/azure/defender-for-cloud/iac-vulnerabilities)
+
+### 5. Container Scanning
+
+trivy を使用する。
+
+https://github.com/aquasecurity/trivy-action
